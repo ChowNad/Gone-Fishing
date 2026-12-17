@@ -1,0 +1,12 @@
+{
+    // Opens the game directly in Chrome; no local web server needed.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Open Gone Fishing",
+            "file": "${workspaceFolder}/Gone Fishing.html"
+        }
+    ]
+}
