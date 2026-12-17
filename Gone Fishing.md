@@ -1,0 +1,1 @@
+Space casts the line and reels it back in. Arrow keys guide the hook. Catch fish, dodge trash, grab bonus items.
